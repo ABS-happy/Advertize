@@ -1,0 +1,6 @@
+{
+  "name": "Advertize",
+  "description": "Shoppable vertical ad-reels discovery app with curated drops, interactive filters, brand profiles, product quick-views, and ad ratings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

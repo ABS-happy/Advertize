@@ -1,0 +1,287 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Profile — Advertize</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e36e36ee11ad0a1d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'acid-lime': '#CCFF00',
+        'on-acid-lime': '#0D0D0F',
+        'hot-magenta': '#FF2E93',
+        'on-hot-magenta': '#0D0D0F',
+        'cyber-purple': '#9D4EDD',
+        'on-cyber-purple': '#020203',
+        'primary': '#CCFF00',
+        'on-primary': '#0D0D0F',
+        'primary-container': '#283500',
+        'on-primary-container': '#DAFF6E',
+        'secondary': '#FF2E93',
+        'on-secondary': '#0D0D0F',
+        'secondary-container': '#640034',
+        'on-secondary-container': '#FFD9E3',
+        'tertiary': '#9D4EDD',
+        'on-tertiary': '#020203',
+        'tertiary-container': '#4C007D',
+        'on-tertiary-container': '#F2DAFF',
+        'surface': '#0D0D0F',
+        'on-surface': '#F3F0F2',
+        'surface-container-low': '#16161A',
+        'surface-container': '#1B1B1D',
+        'surface-container-high': '#242428',
+        'surface-container-highest': '#313032',
+        'on-surface-variant': '#ADAAAD',
+        'outline': '#5F5E60',
+        'outline-variant': '#313032',
+        'error': '#FF5449',
+        'on-error': '#0D0D0F',
+        'success': '#4ADE80',
+        'on-success': '#0D0D0F',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '28px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Syne"', 'sans-serif'],
+        'headline': ['"Syne"', 'sans-serif'],
+        'title': ['"Montserrat"', 'sans-serif'],
+        'body': ['"Montserrat"', 'sans-serif'],
+        'label': ['"Montserrat"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '30px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'mono-lg': ['18px', { lineHeight: '22px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface antialiased">
+  <div class="min-h-screen w-full max-w-[390px] mx-auto bg-surface flex flex-col">
+    <!-- Top Bar -->
+    <header class="px-page-margin pt-gutter-xl pb-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-md min-w-0">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrC4ICHh2Sn4UJlzRySC_TGkc6s1KlrhaSCASPXGpqZgSRtStVAaKb5rTAqbSlw7y1xAKOg6NGZ-QtKiw2mSTA0tHUIYERnFW9MTtdG-yq9ZLQF8wlXQyKp_5VqwVfujiUTmZrvgKe_Qnft8OkeG1lQ4u9vtSZqqxY9hTKfnQiOgvuoKguJ5Qa-vAE7PzbUHV8XCe-0Rxd9hVBE5PYc-VK-PrvhpfAhrbE61kzABkUES4TPhdPslXZz_" alt="Maya Chen avatar" class="w-16 h-16 rounded-full object-cover border-2 border-primary shrink-0" data-stitch-original-src="d73563007ca3b67d===../../images/avatar_creator.jpg">
+        <div class="flex flex-col min-w-0">
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-md" class="font-display text-headline-md text-on-surface truncate">@maya.drops</h1>
+          <div class="flex items-center gap-gutter-sm">
+            <span class="font-mono text-label-sm text-primary tabular-nums" data-design-text-token="label-sm">14 FOLLOWING</span>
+            <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">· 28 Liked</span>
+          </div>
+        </div>
+      </div>
+
+      <button type="button" aria-label="Profile settings" class="w-10 h-10 rounded-full bg-surface-container text-on-surface border border-outline-variant inline-flex items-center justify-center shrink-0 hover:border-primary">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">settings</span>
+      </button>
+    </header>
+
+    <!-- Two Tabs: Following Brands & Liked Reels -->
+    <div class="px-page-margin border-b border-outline-variant grid grid-cols-2" role="tablist">
+      <button id="tab-following" type="button" role="tab" aria-selected="true" aria-controls="panel-following" onclick="switchProfileTab(&#39;following&#39;)" class="py-gutter-sm font-label text-label-md text-primary border-b-2 border-primary">Following Brands</button>
+      <button id="tab-liked" type="button" role="tab" aria-selected="false" aria-controls="panel-liked" onclick="switchProfileTab(&#39;liked&#39;)" class="py-gutter-sm font-label text-label-md text-on-surface-variant border-b-2 border-transparent hover:text-on-surface">Liked Reels</button>
+    </div>
+
+    <!-- Main Tab Panels -->
+    <main class="flex-1 pb-24">
+      <!-- Tab 1: Following Brands -->
+      <section id="panel-following" role="tabpanel" class="px-page-margin pt-gutter-md flex flex-col gap-gutter-sm">
+        <!-- Brand Row 1 -->
+        <div class="rounded-lg bg-surface-container border border-outline-variant p-gutter-md flex items-center justify-between gap-gutter-md">
+          <a href="../brand-profile/BrandProfile.html" class="flex items-center gap-gutter-md min-w-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBoTiVsyfcqZSHje9DWxjorUmnqLYNSOyjY8wXbORo6KJ63BBXA2rSgvrBewegjBLx4uEhwt2hp7cFTk6SXOoC_FLyEjBXAxVDsPZlFG9zcT0sIOxKD5fMdfLE5-7CRKqim9Ua4qvXQVCqz03ZyMvCtS4NREcUMlwiB-05bUKaElro8PFdKgMIpemJprrvznXau9xiu7mQC6HLTcOQtXoccBsWg9BdTJ2Gz_F6IkePhv0FXlo5ZRHtCInDz" alt="Kinetix Lab logo" class="w-11 h-11 rounded-full object-cover border border-outline-variant shrink-0" data-stitch-original-src="1d93e1ad7c4af0f0===../../images/brand_logo_kinetix.jpg">
+            <div class="flex flex-col min-w-0">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="font-headline text-title-md text-on-surface truncate" data-design-text-token="title-md">Kinetix Lab</span>
+                <span class="material-symbols-outlined text-primary text-body-md shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-label="Verified">verified</span>
+              </div>
+              <span class="font-body text-body-sm text-on-surface-variant truncate" data-design-text-token="body-sm">@kinetixlab · Sneakers</span>
+            </div>
+          </a>
+          <button type="button" onclick="toggleBrandFollow(this)" class="rounded-full bg-surface-container-highest border border-outline-variant text-on-surface px-gutter-md py-gutter-xs font-label text-label-sm shrink-0">Following</button>
+        </div>
+
+        <!-- Brand Row 2 -->
+        <div class="rounded-lg bg-surface-container border border-outline-variant p-gutter-md flex items-center justify-between gap-gutter-md">
+          <a href="../brand-profile/BrandProfile.html" class="flex items-center gap-gutter-md min-w-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCYtHBDM_ijG5y6sKntNhdUXceHVNJ6CknNfCvvhoDhWeUoBPVhZ8z-vShZlDh-H5W6Pcz1uM6hWRtjqaLgCUDBsBlNAnuFhN02JC5QGlyeblcnhBfmtwlic2JIng_1D8fkpnLGYjdJ4NU4eVVs4RwPx-umqecYMVmm03wW7w_ZUsMYiPoe_ynPuHAZF0P_0Cq8hCCG7SMk11TEtUpKCsvu32aPWv1CIPiZFFZp1nmm_anRGTe27bwSF7P_qRw" alt="Archive Crew logo" class="w-11 h-11 rounded-full object-cover border border-outline-variant shrink-0" data-stitch-original-src="903ef4790060a369===../../images/reel_preview_hoodie.jpg">
+            <div class="flex flex-col min-w-0">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="font-headline text-title-md text-on-surface truncate" data-design-text-token="title-md">Archive Crew</span>
+                <span class="material-symbols-outlined text-primary text-body-md shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-label="Verified">verified</span>
+              </div>
+              <span class="font-body text-body-sm text-on-surface-variant truncate" data-design-text-token="body-sm">@archivecrew · Fashion</span>
+            </div>
+          </a>
+          <button type="button" onclick="toggleBrandFollow(this)" class="rounded-full bg-surface-container-highest border border-outline-variant text-on-surface px-gutter-md py-gutter-xs font-label text-label-sm shrink-0">Following</button>
+        </div>
+
+        <!-- Brand Row 3 -->
+        <div class="rounded-lg bg-surface-container border border-outline-variant p-gutter-md flex items-center justify-between gap-gutter-md">
+          <a href="../brand-profile/BrandProfile.html" class="flex items-center gap-gutter-md min-w-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDboVWsm3lWIg-rVw7bG7Vk2LXDV7gd_PNJX_gHupJvLcypeyVBxNveaqlaXKi_ZYd93RxarKE_KmP_B3MkOvtk1VIIMm3hu9OMUsVU8410T5xk0Ei_gJVg5jhwnKOP2rOT8kWUl43defXuJEzVUvURehpxKiMATa2RZFq2ge5bGkpFh82yD74enJzzur_iV8EUfL6wPWtrksmVKzlSmVgtqmUNaD-zUZHEDCGqMbuoGfbYMlLiE5eSzw" alt="Pulse Audio logo" class="w-11 h-11 rounded-full object-cover border border-outline-variant shrink-0" data-stitch-original-src="ca3d604c28db98f7===../../images/reel_audio_pods.jpg">
+            <div class="flex flex-col min-w-0">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="font-headline text-title-md text-on-surface truncate" data-design-text-token="title-md">Pulse Audio</span>
+                <span class="material-symbols-outlined text-primary text-body-md shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-label="Verified">verified</span>
+              </div>
+              <span class="font-body text-body-sm text-on-surface-variant truncate" data-design-text-token="body-sm">@pulseaudio · Tech</span>
+            </div>
+          </a>
+          <button type="button" onclick="toggleBrandFollow(this)" class="rounded-full bg-surface-container-highest border border-outline-variant text-on-surface px-gutter-md py-gutter-xs font-label text-label-sm shrink-0">Following</button>
+        </div>
+
+        <!-- Brand Row 4 -->
+        <div class="rounded-lg bg-surface-container border border-outline-variant p-gutter-md flex items-center justify-between gap-gutter-md">
+          <a href="../brand-profile/BrandProfile.html" class="flex items-center gap-gutter-md min-w-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB5YI5BaVrYLlEkIEUl--Y0W9oMN1_VCnsHI6pQhFNezAdzoNMYl1WKTnct50V2kpJu7I_UA_SMgC-cDlIS3LimWcyngYoZkUsW_ASB3wD3l0nuBwvAcQuZchjINJZMi5bzoIFFDGNmmnAkDDectzf9m7fvNGIb7e6kvXU4McXdY7flwzy64nZk8G2uO0DJXmjAKGSng0orWxT8tDq0uTtH56UzgHW5DZAF8gWvRUmCHe4tFtyhJdaTDF0" alt="Glow Lab logo" class="w-11 h-11 rounded-full object-cover border border-outline-variant shrink-0" data-stitch-original-src="2906b43d767b4f9c===../../images/reel_beauty_serum.jpg">
+            <div class="flex flex-col min-w-0">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="font-headline text-title-md text-on-surface truncate" data-design-text-token="title-md">Glow Lab</span>
+                <span class="material-symbols-outlined text-primary text-body-md shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-label="Verified">verified</span>
+              </div>
+              <span class="font-body text-body-sm text-on-surface-variant truncate" data-design-text-token="body-sm">@glowlab · Beauty</span>
+            </div>
+          </a>
+          <button type="button" onclick="toggleBrandFollow(this)" class="rounded-full bg-surface-container-highest border border-outline-variant text-on-surface px-gutter-md py-gutter-xs font-label text-label-sm shrink-0">Following</button>
+        </div>
+      </section>
+
+      <!-- Tab 2: Liked Reels (3-Column Grid) -->
+      <section id="panel-liked" role="tabpanel" hidden class="grid grid-cols-3 gap-0.5 pt-0.5">
+        <a href="../reels-feed/ReelsFeed.html" class="aspect-[9/16] relative bg-surface-container overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCkkOGnzPpWBPsBw-HGaxtgA8hgSHI6X-51FPV520MHvp8Wcv2ZdrrKsOeQYXIZ697JEO_4HMjYJnE7x6NB7rz00rExcD3HdY0vfRGrDld6VT06J0N3ensnsXh2qaqZCI5m3MI7kT2tY76leMnbXCkjdV5KUg-F82qhh9_YXV8AtKww6Qw2eQJSp42azyeX_LozNC3Tqz7vBijicskOYJF5iHvgQ7A-bttkR74K7Efz0dXzSXR32nKETmJO" alt="Liked sneaker reel" class="w-full h-full object-cover" data-stitch-original-src="86bbc7730adc2b31===../../images/reel_sneaker_drop.jpg">
+        </a>
+        <a href="../reels-feed/ReelsFeed.html" class="aspect-[9/16] relative bg-surface-container overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCYtHBDM_ijG5y6sKntNhdUXceHVNJ6CknNfCvvhoDhWeUoBPVhZ8z-vShZlDh-H5W6Pcz1uM6hWRtjqaLgCUDBsBlNAnuFhN02JC5QGlyeblcnhBfmtwlic2JIng_1D8fkpnLGYjdJ4NU4eVVs4RwPx-umqecYMVmm03wW7w_ZUsMYiPoe_ynPuHAZF0P_0Cq8hCCG7SMk11TEtUpKCsvu32aPWv1CIPiZFFZp1nmm_anRGTe27bwSF7P_qRw" alt="Liked hoodie reel" class="w-full h-full object-cover" data-stitch-original-src="903ef4790060a369===../../images/reel_preview_hoodie.jpg">
+        </a>
+        <a href="../reels-feed/ReelsFeed.html" class="aspect-[9/16] relative bg-surface-container overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrB5YI5BaVrYLlEkIEUl--Y0W9oMN1_VCnsHI6pQhFNezAdzoNMYl1WKTnct50V2kpJu7I_UA_SMgC-cDlIS3LimWcyngYoZkUsW_ASB3wD3l0nuBwvAcQuZchjINJZMi5bzoIFFDGNmmnAkDDectzf9m7fvNGIb7e6kvXU4McXdY7flwzy64nZk8G2uO0DJXmjAKGSng0orWxT8tDq0uTtH56UzgHW5DZAF8gWvRUmCHe4tFtyhJdaTDF0" alt="Liked serum reel" class="w-full h-full object-cover" data-stitch-original-src="2906b43d767b4f9c===../../images/reel_beauty_serum.jpg">
+        </a>
+        <a href="../reels-feed/ReelsFeed.html" class="aspect-[9/16] relative bg-surface-container overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDboVWsm3lWIg-rVw7bG7Vk2LXDV7gd_PNJX_gHupJvLcypeyVBxNveaqlaXKi_ZYd93RxarKE_KmP_B3MkOvtk1VIIMm3hu9OMUsVU8410T5xk0Ei_gJVg5jhwnKOP2rOT8kWUl43defXuJEzVUvURehpxKiMATa2RZFq2ge5bGkpFh82yD74enJzzur_iV8EUfL6wPWtrksmVKzlSmVgtqmUNaD-zUZHEDCGqMbuoGfbYMlLiE5eSzw" alt="Liked audio pods reel" class="w-full h-full object-cover" data-stitch-original-src="ca3d604c28db98f7===../../images/reel_audio_pods.jpg">
+        </a>
+        <a href="../reels-feed/ReelsFeed.html" class="aspect-[9/16] relative bg-surface-container overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDzLsKqmA2Vsm-Zi-gwMDZvqF8js3Zf3oKEn6cyDFBSz8KcDl3t65HjdliVeLymjt4KKZkuoQGifzHKOX0DDt48wjm9bAXDt3ZtLT1O8J5KlozPbPDO9QdWBuoAjObcQefl1z-Oo-E6K1-SQUdIleDiu4FHGhEYKUdGaENraTrwwPSRj6PsZRCna0bgglRAktrq9rK0DOZh7iphZxR9R61yQwo-OHhWGr-9Pj5MFfNAe9_f98KG2KMqzw" alt="Liked matcha reel" class="w-full h-full object-cover" data-stitch-original-src="99a1f80a8ca260f6===../../images/reel_matcha_can.jpg">
+        </a>
+        <a href="../reels-feed/ReelsFeed.html" class="aspect-[9/16] relative bg-surface-container overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrC2RjMI88PsNSLYtmToDtKYMmxdHX5SZXW2ufVY45gJGRSpI6LZeSYRNm7qYCpbTH0-mFlQoIRsk-DplYgwh5mFxHITvVbww1crO0KNwceyC96r_vZ58SNxXHtzfQdEVZ70jit3S55MOMsjurrUMhVlatul9TZGnWyFjNPjtL402VytXxp2j7EZD5h1LcLhqcTk8YCZQV-PEdUVIZkwJpbQESV_3qqhAj9Ic754kKKXUaz12l1mwtUv9w" alt="Liked jacket reel" class="w-full h-full object-cover" data-stitch-original-src="3eecd7705518900f===../../images/reel_jacket_fit.jpg">
+        </a>
+      </section>
+    </main>
+
+    <!-- Minimal 4-Icon Bottom Navigation Bar (Profile Active) -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] z-40 bg-surface/90 backdrop-blur-md border-t border-outline-variant px-gutter-md py-gutter-sm grid grid-cols-4 gap-gutter-xs">
+      <a href="../reels-feed/ReelsFeed.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">home</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Home</span>
+      </a>
+      <a href="../explore/Explore.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Explore</span>
+      </a>
+      <a href="../saved-ads/SavedAds.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">bookmark</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Saved</span>
+      </a>
+      <a href="UserProfile.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-primary">
+        <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">person</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Profile</span>
+      </a>
+    </nav>
+  </div>
+
+  <script>
+    function switchProfileTab(tab) {
+      var followingTab = document.getElementById('tab-following');
+      var likedTab = document.getElementById('tab-liked');
+      var followingPanel = document.getElementById('panel-following');
+      var likedPanel = document.getElementById('panel-liked');
+
+      if (tab === 'following') {
+        followingTab.setAttribute('aria-selected', 'true');
+        likedTab.setAttribute('aria-selected', 'false');
+        followingTab.className = 'py-gutter-sm font-label text-label-md text-primary border-b-2 border-primary';
+        likedTab.className = 'py-gutter-sm font-label text-label-md text-on-surface-variant border-b-2 border-transparent hover:text-on-surface';
+        followingPanel.hidden = false;
+        likedPanel.hidden = true;
+      } else {
+        likedTab.setAttribute('aria-selected', 'true');
+        followingTab.setAttribute('aria-selected', 'false');
+        likedTab.className = 'py-gutter-sm font-label text-label-md text-primary border-b-2 border-primary';
+        followingTab.className = 'py-gutter-sm font-label text-label-md text-on-surface-variant border-b-2 border-transparent hover:text-on-surface';
+        likedPanel.hidden = false;
+        followingPanel.hidden = true;
+      }
+    }
+
+    function toggleBrandFollow(btn) {
+      if (btn.textContent.trim() === 'Following') {
+        btn.textContent = 'Follow';
+        btn.className = 'rounded-full bg-primary text-on-primary px-gutter-md py-gutter-xs font-label text-label-sm shrink-0';
+      } else {
+        btn.textContent = 'Following';
+        btn.className = 'rounded-full bg-surface-container-highest border border-outline-variant text-on-surface px-gutter-md py-gutter-xs font-label text-label-sm shrink-0';
+      }
+    }
+  </script>
+
+
+</body></html>

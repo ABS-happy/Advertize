@@ -1,0 +1,211 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Brand & Accent Colors */
+  --color-acid-lime: #CCFF00;
+  --color-on-acid-lime: #0D0D0F;
+  --color-hot-magenta: #FF2E93;
+  --color-on-hot-magenta: #0D0D0F;
+  --color-cyber-purple: #9D4EDD;
+  --color-on-cyber-purple: #020203;
+
+  --color-primary: #CCFF00;
+  --color-on-primary: #0D0D0F;
+  --color-primary-container: #283500;
+  --color-on-primary-container: #DAFF6E;
+
+  --color-secondary: #FF2E93;
+  --color-on-secondary: #0D0D0F;
+  --color-secondary-container: #640034;
+  --color-on-secondary-container: #FFD9E3;
+
+  --color-tertiary: #9D4EDD;
+  --color-on-tertiary: #020203;
+  --color-tertiary-container: #4C007D;
+  --color-on-tertiary-container: #F2DAFF;
+
+  /* Surface Palette */
+  --color-surface: #0D0D0F;
+  --color-on-surface: #F3F0F2;
+  --color-surface-container-low: #16161A;
+  --color-surface-container: #1B1B1D;
+  --color-surface-container-high: #242428;
+  --color-surface-container-highest: #313032;
+  --color-on-surface-variant: #ADAAAD;
+  --color-outline: #5F5E60;
+  --color-outline-variant: #313032;
+
+  /* Semantic */
+  --color-error: #FF5449;
+  --color-on-error: #0D0D0F;
+  --color-success: #4ADE80;
+  --color-on-success: #0D0D0F;
+
+  /* Fonts */
+  --font-display: "Syne", sans-serif;
+  --font-headline: "Syne", sans-serif;
+  --font-title: "Montserrat", sans-serif;
+  --font-body: "Montserrat", sans-serif;
+  --font-label: "Montserrat", sans-serif;
+  --font-mono: "Space Mono", monospace;
+
+  /* Spacing tokens */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 12px;
+  --spacing-gutter-lg: 16px;
+  --spacing-gutter-xl: 24px;
+  --spacing-section: 28px;
+  --spacing-page-margin: 16px;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #0D0D0F;
+    color: #F3F0F2;
+    font-family: "Montserrat", sans-serif;
+    overflow-x: hidden;
+  }
+
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible {
+    outline: 2px solid #CCFF00;
+    outline-offset: 2px;
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  user-select: none;
+}
+
+.material-symbols-filled {
+  font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom Acid Lime Range Slider */
+input[type="range"].lime-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: #313032;
+  height: 6px;
+  border-radius: 9999px;
+}
+
+input[type="range"].lime-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: #CCFF00;
+  border: 2px solid #0D0D0F;
+  cursor: pointer;
+  box-shadow: 0 0 0 3px rgba(204, 255, 0, 0.2);
+}
+
+input[type="range"].lime-slider::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: #CCFF00;
+  border: 2px solid #0D0D0F;
+  cursor: pointer;
+  box-shadow: 0 0 0 3px rgba(204, 255, 0, 0.2);
+}
+
+@keyframes sheetSlideUp {
+  from {
+    transform: translateY(36px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes toastPop {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 16px) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
+  }
+}
+
+@keyframes heartBurst {
+  0% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  35% {
+    opacity: 1;
+    transform: scale(1.18);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.35);
+  }
+}
+
+.animate-sheet-up {
+  animation: sheetSlideUp 220ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-fade-in {
+  animation: fadeIn 180ms ease-out forwards;
+}
+
+.animate-toast-pop {
+  animation: toastPop 220ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-heart-burst {
+  animation: heartBurst 650ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-sheet-up,
+  .animate-fade-in,
+  .animate-toast-pop,
+  .animate-heart-burst {
+    animation: none;
+  }
+}

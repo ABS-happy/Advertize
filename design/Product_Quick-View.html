@@ -1,0 +1,184 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Quick-View — Advertize</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e36e36ee11ad0a1d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'acid-lime': '#CCFF00',
+        'on-acid-lime': '#0D0D0F',
+        'hot-magenta': '#FF2E93',
+        'on-hot-magenta': '#0D0D0F',
+        'cyber-purple': '#9D4EDD',
+        'on-cyber-purple': '#020203',
+        'primary': '#CCFF00',
+        'on-primary': '#0D0D0F',
+        'primary-container': '#283500',
+        'on-primary-container': '#DAFF6E',
+        'secondary': '#FF2E93',
+        'on-secondary': '#0D0D0F',
+        'secondary-container': '#640034',
+        'on-secondary-container': '#FFD9E3',
+        'tertiary': '#9D4EDD',
+        'on-tertiary': '#020203',
+        'tertiary-container': '#4C007D',
+        'on-tertiary-container': '#F2DAFF',
+        'surface': '#0D0D0F',
+        'on-surface': '#F3F0F2',
+        'surface-container-low': '#16161A',
+        'surface-container': '#1B1B1D',
+        'surface-container-high': '#242428',
+        'surface-container-highest': '#313032',
+        'on-surface-variant': '#ADAAAD',
+        'outline': '#5F5E60',
+        'outline-variant': '#313032',
+        'error': '#FF5449',
+        'on-error': '#0D0D0F',
+        'success': '#4ADE80',
+        'on-success': '#0D0D0F',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '28px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Syne"', 'sans-serif'],
+        'headline': ['"Syne"', 'sans-serif'],
+        'title': ['"Montserrat"', 'sans-serif'],
+        'body': ['"Montserrat"', 'sans-serif'],
+        'label': ['"Montserrat"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '30px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'mono-lg': ['18px', { lineHeight: '22px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface antialiased">
+  <div class="min-h-screen w-full max-w-[390px] mx-auto bg-surface relative flex flex-col justify-end overflow-hidden">
+    <!-- Dimmed Background Ad Reel -->
+    <div class="absolute inset-0">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrCkkOGnzPpWBPsBw-HGaxtgA8hgSHI6X-51FPV520MHvp8Wcv2ZdrrKsOeQYXIZ697JEO_4HMjYJnE7x6NB7rz00rExcD3HdY0vfRGrDld6VT06J0N3ensnsXh2qaqZCI5m3MI7kT2tY76leMnbXCkjdV5KUg-F82qhh9_YXV8AtKww6Qw2eQJSp42azyeX_LozNC3Tqz7vBijicskOYJF5iHvgQ7A-bttkR74K7Efz0dXzSXR32nKETmJO" alt="Dimmed Kinetix Lab sneaker ad reel" class="w-full h-full object-cover opacity-45" data-stitch-original-src="86bbc7730adc2b31===../../images/reel_sneaker_drop.jpg">
+      <div class="absolute inset-0 bg-surface/65 backdrop-blur-sm"></div>
+    </div>
+
+    <!-- Top Dismiss Bar over Dimmed Reel -->
+    <header class="fixed top-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] z-20 px-page-margin pt-gutter-lg flex items-center justify-between">
+      <a href="../reels-feed/ReelsFeed.html" aria-label="Back to Ad Reels Feed" class="w-9 h-9 rounded-full bg-surface/75 backdrop-blur-md border border-outline-variant text-on-surface inline-flex items-center justify-center">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </a>
+      <span class="font-mono text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-surface/75 backdrop-blur-md border border-outline-variant text-on-surface-variant" data-design-text-token="label-sm">QUICK VIEW</span>
+    </header>
+
+    <!-- Sleek Dark Glassmorphic Bottom Sheet -->
+    <section aria-label="Product quick view" role="dialog" aria-modal="true" class="relative z-30 rounded-t-xl bg-surface-container/90 backdrop-blur-xl border-t border-outline-variant p-page-margin pb-gutter-xl flex flex-col gap-gutter-lg">
+      <!-- Drag Handle -->
+      <div class="w-10 h-1 rounded-full bg-outline mx-auto" aria-hidden="true"></div>
+
+      <!-- Product Summary Row -->
+      <div class="flex items-center gap-gutter-md">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCkkOGnzPpWBPsBw-HGaxtgA8hgSHI6X-51FPV520MHvp8Wcv2ZdrrKsOeQYXIZ697JEO_4HMjYJnE7x6NB7rz00rExcD3HdY0vfRGrDld6VT06J0N3ensnsXh2qaqZCI5m3MI7kT2tY76leMnbXCkjdV5KUg-F82qhh9_YXV8AtKww6Qw2eQJSp42azyeX_LozNC3Tqz7vBijicskOYJF5iHvgQ7A-bttkR74K7Efz0dXzSXR32nKETmJO" alt="Zero-G Runner v2" class="w-24 h-24 rounded-lg object-cover border border-outline-variant shrink-0" data-stitch-original-src="86bbc7730adc2b31===../../images/reel_sneaker_drop.jpg">
+        <div class="flex-1 min-w-0 flex flex-col gap-gutter-xs">
+          <a href="../brand-profile/BrandProfile.html" class="inline-flex items-center gap-gutter-xs">
+            <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Kinetix Lab</span>
+            <span class="material-symbols-outlined text-primary text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-label="Verified brand">verified</span>
+          </a>
+          <h1 class="font-display text-headline-md text-on-surface text-balance" data-design-text-token="headline-md">Zero-G Runner v2</h1>
+          <p class="font-mono text-headline-md text-on-surface tabular-nums" data-design-text-token="headline-md">$165</p>
+        </div>
+      </div>
+
+      <!-- Size / Variant Pills -->
+      <div class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Select Size</span>
+          <span class="font-mono text-label-sm text-primary" data-design-text-token="label-sm">IN STOCK</span>
+        </div>
+        <div class="grid grid-cols-4 gap-gutter-sm">
+          <button type="button" onclick="selectVariant(this)" class="size-pill rounded-full bg-surface-container-high border border-outline-variant text-on-surface py-gutter-sm font-mono text-label-md hover:border-primary">US 8</button>
+          <button type="button" onclick="selectVariant(this)" aria-pressed="true" class="size-pill rounded-full bg-primary text-on-primary border border-primary py-gutter-sm font-mono text-label-md">US 9</button>
+          <button type="button" onclick="selectVariant(this)" class="size-pill rounded-full bg-surface-container-high border border-outline-variant text-on-surface py-gutter-sm font-mono text-label-md hover:border-primary">US 10</button>
+          <button type="button" onclick="selectVariant(this)" class="size-pill rounded-full bg-surface-container-high border border-outline-variant text-on-surface py-gutter-sm font-mono text-label-md hover:border-primary">US 11</button>
+        </div>
+      </div>
+
+      <!-- Full-Width Acid-Lime Go to Store Button -->
+      <a href="../brand-profile/BrandProfile.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary text-on-primary px-gutter-xl py-gutter-md font-label text-label-lg transition-transform duration-state-change ease-state-change active:scale-95">
+        <span data-design-text-token="label-lg">Go to Store</span>
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+      </a>
+    </section>
+  </div>
+
+  <script>
+    function selectVariant(btn) {
+      document.querySelectorAll('.size-pill').forEach(function(el) {
+        el.setAttribute('aria-pressed', 'false');
+        el.className = 'size-pill rounded-full bg-surface-container-high border border-outline-variant text-on-surface py-gutter-sm font-mono text-label-md hover:border-primary';
+      });
+      btn.setAttribute('aria-pressed', 'true');
+      btn.className = 'size-pill rounded-full bg-primary text-on-primary border border-primary py-gutter-sm font-mono text-label-md';
+    }
+  </script>
+
+
+</body></html>
