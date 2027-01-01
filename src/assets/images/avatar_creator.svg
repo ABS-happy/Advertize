@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Maya Chen avatar">
+  <defs>
+    <radialGradient id="mbg" cx="30%" cy="22%" r="85%">
+      <stop offset="0%" stop-color="#2D331B" />
+      <stop offset="55%" stop-color="#18181C" />
+      <stop offset="100%" stop-color="#0D0D0F" />
+    </radialGradient>
+    <linearGradient id="mlime" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E6FF66" />
+      <stop offset="100%" stop-color="#CCFF00" />
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" fill="url(#mbg)" />
+  <circle cx="128" cy="128" r="108" fill="none" stroke="url(#mlime)" stroke-width="4" stroke-opacity="0.45" />
+  <circle cx="128" cy="96" r="38" fill="#F4F4F5" fill-opacity="0.92" />
+  <path d="M56 218c8-44 36-70 72-70s64 26 72 70" fill="url(#mlime)" />
+  <path d="M98 168l30 28 30-28" fill="none" stroke="#0D0D0F" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

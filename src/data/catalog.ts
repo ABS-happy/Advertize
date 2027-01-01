@@ -1,24 +1,26 @@
 import type { AdReel, Brand, CategoryName, ExploreCategory, InterestOption, OfferType } from '../types';
+import reelSneakerDrop from '../assets/images/reel_sneaker_drop_1798781383286.jpg';
+import reelSneakerNight from '../assets/images/reel_sneaker_night.jpg';
+import brandLogoKinetix from '../assets/images/brand_logo_kinetix.svg';
+import reelHoodie from '../assets/images/reel_hoodie_1798781383992.jpg';
+import avatarCreator from '../assets/images/avatar_creator.svg';
+import reelAudioPods from '../assets/images/reel_audio_pods_1798781382750.jpg';
+import reelBeautySerum from '../assets/images/reel_beauty_serum_1798781384650.jpg';
+import reelMatchaCan from '../assets/images/reel_matcha_can_1798781383865.jpg';
+import reelJacketFit from '../assets/images/reel_jacket_fit_1798781386017.jpg';
+import productCargoPant from '../assets/images/product_cargo_pant.jpg';
 
 export const IMAGES = {
-  REEL_SNEAKER_DROP:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCkkOGnzPpWBPsBw-HGaxtgA8hgSHI6X-51FPV520MHvp8Wcv2ZdrrKsOeQYXIZ697JEO_4HMjYJnE7x6NB7rz00rExcD3HdY0vfRGrDld6VT06J0N3ensnsXh2qaqZCI5m3MI7kT2tY76leMnbXCkjdV5KUg-F82qhh9_YXV8AtKww6Qw2eQJSp42azyeX_LozNC3Tqz7vBijicskOYJF5iHvgQ7A-bttkR74K7Efz0dXzSXR32nKETmJO',
-  BRAND_LOGO_KINETIX:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBoTiVsyfcqZSHje9DWxjorUmnqLYNSOyjY8wXbORo6KJ63BBXA2rSgvrBewegjBLx4uEhwt2hp7cFTk6SXOoC_FLyEjBXAxVDsPZlFG9zcT0sIOxKD5fMdfLE5-7CRKqim9Ua4qvXQVCqz03ZyMvCtS4NREcUMlwiB-05bUKaElro8PFdKgMIpemJprrvznXau9xiu7mQC6HLTcOQtXoccBsWg9BdTJ2Gz_F6IkePhv0FXlo5ZRHtCInDz',
-  REEL_HOODIE:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCYtHBDM_ijG5y6sKntNhdUXceHVNJ6CknNfCvvhoDhWeUoBPVhZ8z-vShZlDh-H5W6Pcz1uM6hWRtjqaLgCUDBsBlNAnuFhN02JC5QGlyeblcnhBfmtwlic2JIng_1D8fkpnLGYjdJ4NU4eVVs4RwPx-umqecYMVmm03wW7w_ZUsMYiPoe_ynPuHAZF0P_0Cq8hCCG7SMk11TEtUpKCsvu32aPWv1CIPiZFFZp1nmm_anRGTe27bwSF7P_qRw',
-  AVATAR_CREATOR:
-    'https://lh3.googleusercontent.com/aida/ALJJyrC4ICHh2Sn4UJlzRySC_TGkc6s1KlrhaSCASPXGpqZgSRtStVAaKb5rTAqbSlw7y1xAKOg6NGZ-QtKiw2mSTA0tHUIYERnFW9MTtdG-yq9ZLQF8wlXQyKp_5VqwVfujiUTmZrvgKe_Qnft8OkeG1lQ4u9vtSZqqxY9hTKfnQiOgvuoKguJ5Qa-vAE7PzbUHV8XCe-0Rxd9hVBE5PYc-VK-PrvhpfAhrbE61kzABkUES4TPhdPslXZz_',
-  REEL_AUDIO_PODS:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDboVWsm3lWIg-rVw7bG7Vk2LXDV7gd_PNJX_gHupJvLcypeyVBxNveaqlaXKi_ZYd93RxarKE_KmP_B3MkOvtk1VIIMm3hu9OMUsVU8410T5xk0Ei_gJVg5jhwnKOP2rOT8kWUl43defXuJEzVUvURehpxKiMATa2RZFq2ge5bGkpFh82yD74enJzzur_iV8EUfL6wPWtrksmVKzlSmVgtqmUNaD-zUZHEDCGqMbuoGfbYMlLiE5eSzw',
-  REEL_BEAUTY_SERUM:
-    'https://lh3.googleusercontent.com/aida/ALJJyrB5YI5BaVrYLlEkIEUl--Y0W9oMN1_VCnsHI6pQhFNezAdzoNMYl1WKTnct50V2kpJu7I_UA_SMgC-cDlIS3LimWcyngYoZkUsW_ASB3wD3l0nuBwvAcQuZchjINJZMi5bzoIFFDGNmmnAkDDectzf9m7fvNGIb7e6kvXU4McXdY7flwzy64nZk8G2uO0DJXmjAKGSng0orWxT8tDq0uTtH56UzgHW5DZAF8gWvRUmCHe4tFtyhJdaTDF0',
-  REEL_MATCHA_CAN:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDzLsKqmA2Vsm-Zi-gwMDZvqF8js3Zf3oKEn6cyDFBSz8KcDl3t65HjdliVeLymjt4KKZkuoQGifzHKOX0DDt48wjm9bAXDt3ZtLT1O8J5KlozPbPDO9QdWBuoAjObcQefl1z-Oo-E6K1-SQUdIleDiu4FHGhEYKUdGaENraTrwwPSRj6PsZRCna0bgglRAktrq9rK0DOZh7iphZxR9R61yQwo-OHhWGr-9Pj5MFfNAe9_f98KG2KMqzw',
-  REEL_JACKET_FIT:
-    'https://lh3.googleusercontent.com/aida/ALJJyrC2RjMI88PsNSLYtmToDtKYMmxdHX5SZXW2ufVY45gJGRSpI6LZeSYRNm7qYCpbTH0-mFlQoIRsk-DplYgwh5mFxHITvVbww1crO0KNwceyC96r_vZ58SNxXHtzfQdEVZ70jit3S55MOMsjurrUMhVlatul9TZGnWyFjNPjtL402VytXxp2j7EZD5h1LcLhqcTk8YCZQV-PEdUVIZkwJpbQESV_3qqhAj9Ic754kKKXUaz12l1mwtUv9w',
-  PRODUCT_CARGO_PANT:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCKLm-Jm0wGAHgZuzvCpRqqICjHohG35L2zkSb8DaxQYhZuk7Od-j0VF02QhBQborinUmmeSIW5n80knGfp3h-2Yak_1EUeDmUR5Z7hj8UWLKObpbpcFEwZ5mn4UcHqoJnwAYXlz2XHz9zK3uWZNoMWPdNNxqH8PS7QanozNVJBucjgjEzpRmyTzDNZ3K6dPGFd5INR67bgXIf_7rkYSasLzgn6PAW4XkIp8vwiJXC5luyy827z6Yf1RJilhw',
+  REEL_SNEAKER_DROP: reelSneakerDrop,
+  REEL_SNEAKER_NIGHT: reelSneakerNight,
+  BRAND_LOGO_KINETIX: brandLogoKinetix,
+  REEL_HOODIE: reelHoodie,
+  AVATAR_CREATOR: avatarCreator,
+  REEL_AUDIO_PODS: reelAudioPods,
+  REEL_BEAUTY_SERUM: reelBeautySerum,
+  REEL_MATCHA_CAN: reelMatchaCan,
+  REEL_JACKET_FIT: reelJacketFit,
+  PRODUCT_CARGO_PANT: productCargoPant,
 } as const;
 
 export const CURRENT_USER = {
@@ -332,7 +334,7 @@ export const REELS: AdReel[] = [
     brandId: 'kinetix-lab',
     productName: 'Zero-G Night Edition',
     caption: 'Reflective knit road test after dark. 180 pairs left.',
-    image: IMAGES.REEL_SNEAKER_DROP,
+    image: IMAGES.REEL_SNEAKER_NIGHT,
     price: 185,
     badgeText: '$185',
     ctaLabel: 'Shop Now · $185',
